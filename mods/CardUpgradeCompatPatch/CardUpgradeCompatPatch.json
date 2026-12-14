@@ -1,0 +1,12 @@
+{
+  "id": "CardUpgradeCompatPatch",
+  "name": "卡牌升级接口兼容补丁",
+  "author": "Antigravity",
+  "description": "兼容修复 v0.114.0 中 CardModel.UpgradeInternal() / DowngradeInternal() 签名变更导致的旧 Mod（如 GensokyoSpire）卡组界面错位与 MissingMethodException。",
+  "version": "1.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

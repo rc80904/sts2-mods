@@ -1,0 +1,12 @@
+{
+  "id": "ClonePerformance",
+  "name": "篝火大量复制优化",
+  "author": "rc80904",
+  "description": "优化几百张牌进入战斗后的校验开销，并减少篝火大量复制时的卡顿。",
+  "version": "1.1.1",
+  "min_game_version": "0.114.0",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": false,
+  "dependencies": []
+}

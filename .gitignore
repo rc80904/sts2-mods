@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.idea/
+original/
+output/
+*.dll
+*.pck
+*.log
+*.zip
+*.pdb
+*.user
+.env

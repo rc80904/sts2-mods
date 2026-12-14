@@ -1,0 +1,12 @@
+{
+  "id": "CloudStartupDedup",
+  "name": "Steam 存档启动去重 / Steam Save Startup Dedup",
+  "author": "Local patch",
+  "description": "云同步关闭时，跳过内容与同步状态均相同的本地历史战绩缓存重写。",
+  "version": "1.0.1",
+  "min_game_version": "0.111.1",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": false,
+  "dependencies": []
+}

@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">$(STS2_GAME_DIR)</GameDir>
+  </PropertyGroup>
+</Project>

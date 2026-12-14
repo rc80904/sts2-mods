@@ -1,0 +1,12 @@
+{
+  "id": "RunWinRates",
+  "name": "角色胜率统计 / Run Win Rates",
+  "author": "rc80904",
+  "description": "在角色数据中查看可折叠的总体、单角色和各进阶胜率。标准与自定义、每日、速战、恐惧分设页签。",
+  "version": "1.1.1",
+  "min_game_version": "0.111.1",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": false,
+  "dependencies": []
+}

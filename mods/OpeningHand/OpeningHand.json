@@ -1,0 +1,12 @@
+{
+  "id": "OpeningHand",
+  "name": "开局手牌整理 / Opening Hand",
+  "author": "rc80904",
+  "description": "整理本地玩家手牌的显示顺序。可配置开局排序、局内抽牌排序、整理快捷键和费用闪烁。设置界面支持五种语言，地图和战斗中的可拖动设置入口可分别开启。",
+  "version": "0.1.13",
+  "min_game_version": "0.107.1",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": false,
+  "dependencies": []
+}

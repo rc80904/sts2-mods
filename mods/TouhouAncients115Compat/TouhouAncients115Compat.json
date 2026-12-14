@@ -1,0 +1,17 @@
+{
+  "id": "TouhouAncients115Compat",
+  "name": "东方先古之民 0.115.0 联机兼容",
+  "author": "rc80904",
+  "description": "修复东方先古之民的联机投票卡住、因幡帝场景路径和优质附魔重复减费导致的联机不同步。",
+  "version": "1.0.1",
+  "min_game_version": "0.115.0",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "dependencies": [
+    {
+      "id": "TouhouAncients",
+      "min_version": null
+    }
+  ]
+}

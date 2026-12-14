@@ -1,0 +1,12 @@
+{
+  "author": "Codex",
+  "dependencies": [],
+  "has_dll": true,
+  "name": "Hand Visibility Probe",
+  "version": "1.6.0",
+  "description": "Local display diagnostics for hand, deck and card choices",
+  "affects_gameplay": false,
+  "has_pck": false,
+  "id": "HandVisibilityProbe",
+  "min_game_version": "0.114.0"
+}

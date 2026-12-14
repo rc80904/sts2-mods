@@ -1,0 +1,12 @@
+{
+  "id": "LocalCombatDamage",
+  "name": "本场伤害",
+  "author": "rc80904",
+  "description": "可拖动的战斗及整局伤害排名，按玩家昵称显示，数据在内存中统计。",
+  "version": "1.1.1",
+  "min_game_version": "0.114.0",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": false,
+  "dependencies": []
+}
